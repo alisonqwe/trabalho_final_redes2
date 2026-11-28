@@ -1,0 +1,7 @@
+ID,Cenario,Metrica,Media,Desvio_Padrao,Total_Retransmissoes
+E01,E01_CUBIC_LAN,Vazao (Mbps),21411.9,535.28,225
+E02,E02_CUBIC_WAN,Vazao (Mbps),6.49,3.89,1023
+E03,E03_BBR_WAN,Vazao (Mbps),7.22,2.64,970
+E04,E04_HTTP2,TTFB (ms),79.09,0.56,-
+E05,E05_HTTP3_Cold,TTFB (ms),54.6,0.63,-
+E06,E06_HTTP3_Warm,TTFB (ms),25.93,0.22,-

@@ -1,0 +1,11 @@
+{
+    servers {
+        protocols h1 h2 h3
+    }
+}
+
+https://172.25.0.30 {
+    tls /etc/caddy/certs/cert.pem /etc/caddy/certs/key.pem
+    root * /usr/share/caddy
+    file_server
+}

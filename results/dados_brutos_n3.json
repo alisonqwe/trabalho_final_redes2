@@ -1,0 +1,153 @@
+{
+  "bloco_a": {
+    "E01_CUBIC_LAN": [
+      {
+        "repeticao": 1,
+        "vazao_mbps": 21709.101,
+        "retransmissoes": 45
+      },
+      {
+        "repeticao": 2,
+        "vazao_mbps": 21205.8528,
+        "retransmissoes": 135
+      },
+      {
+        "repeticao": 3,
+        "vazao_mbps": 22012.4476,
+        "retransmissoes": 0
+      },
+      {
+        "repeticao": 4,
+        "vazao_mbps": 21521.7936,
+        "retransmissoes": 45
+      },
+      {
+        "repeticao": 5,
+        "vazao_mbps": 20610.2801,
+        "retransmissoes": 0
+      }
+    ],
+    "E02_CUBIC_WAN": [
+      {
+        "repeticao": 1,
+        "vazao_mbps": 5.5825,
+        "retransmissoes": 170
+      },
+      {
+        "repeticao": 2,
+        "vazao_mbps": 4.466,
+        "retransmissoes": 139
+      },
+      {
+        "repeticao": 3,
+        "vazao_mbps": 13.3984,
+        "retransmissoes": 436
+      },
+      {
+        "repeticao": 4,
+        "vazao_mbps": 4.6056,
+        "retransmissoes": 138
+      },
+      {
+        "repeticao": 5,
+        "vazao_mbps": 4.3962,
+        "retransmissoes": 140
+      }
+    ],
+    "E03_BBR_WAN": [
+      {
+        "repeticao": 1,
+        "vazao_mbps": 10.8859,
+        "retransmissoes": 280
+      },
+      {
+        "repeticao": 2,
+        "vazao_mbps": 5.3034,
+        "retransmissoes": 146
+      },
+      {
+        "repeticao": 3,
+        "vazao_mbps": 4.1171,
+        "retransmissoes": 143
+      },
+      {
+        "repeticao": 4,
+        "vazao_mbps": 7.5367,
+        "retransmissoes": 197
+      },
+      {
+        "repeticao": 5,
+        "vazao_mbps": 8.2342,
+        "retransmissoes": 204
+      }
+    ]
+  },
+  "bloco_b": {
+    "E04_HTTP2": [
+      {
+        "repeticao": 1,
+        "ttfb_ms": 78.857
+      },
+      {
+        "repeticao": 2,
+        "ttfb_ms": 78.512
+      },
+      {
+        "repeticao": 3,
+        "ttfb_ms": 79.156
+      },
+      {
+        "repeticao": 4,
+        "ttfb_ms": 79.996
+      },
+      {
+        "repeticao": 5,
+        "ttfb_ms": 78.917
+      }
+    ],
+    "E05_HTTP3_Cold": [
+      {
+        "repeticao": 1,
+        "ttfb_ms": 53.698
+      },
+      {
+        "repeticao": 2,
+        "ttfb_ms": 54.664
+      },
+      {
+        "repeticao": 3,
+        "ttfb_ms": 54.999
+      },
+      {
+        "repeticao": 4,
+        "ttfb_ms": 55.329
+      },
+      {
+        "repeticao": 5,
+        "ttfb_ms": 54.314
+      }
+    ],
+    "E06_HTTP3_Warm": [
+      {
+        "repeticao": 1,
+        "ttfb_ms": 25.843
+      },
+      {
+        "repeticao": 2,
+        "ttfb_ms": 25.637
+      },
+      {
+        "repeticao": 3,
+        "ttfb_ms": 25.934
+      },
+      {
+        "repeticao": 4,
+        "ttfb_ms": 26.232
+      },
+      {
+        "repeticao": 5,
+        "ttfb_ms": 25.995
+      }
+    ]
+  }
+}

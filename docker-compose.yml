@@ -1,0 +1,58 @@
+services:
+  server-tcp:
+    build:
+      context: .
+      dockerfile: Dockerfile.iperf
+    container_name: server_tcp_cc
+    privileged: true
+    cap_add:
+      - NET_ADMIN
+    command: iperf3 -s
+    networks:
+      net_bench:
+        ipv4_address: 172.25.0.10
+
+  server-http3:
+    build:
+      context: .
+      dockerfile: Dockerfile.caddy
+    container_name: server_http3_quic
+    cap_add:
+      - NET_ADMIN
+    volumes:
+      - ./certs:/etc/caddy/certs
+      - ./site:/usr/share/caddy
+      - ./Caddyfile:/etc/caddy/Caddyfile
+    networks:
+      net_bench:
+        ipv4_address: 172.25.0.30
+
+  client-bench:
+    image: ymuski/curl-http3:latest
+    container_name: client_bench
+    cap_add:
+      - NET_ADMIN
+    entrypoint: ["sleep", "infinity"]
+    networks:
+      net_bench:
+        ipv4_address: 172.25.0.50
+
+  client-iperf:
+    build:
+      context: .
+      dockerfile: Dockerfile.iperf
+    container_name: client_iperf
+    privileged: true
+    cap_add:
+      - NET_ADMIN
+    entrypoint: ["sleep", "infinity"]
+    networks:
+      net_bench:
+        ipv4_address: 172.25.0.51
+
+networks:
+  net_bench:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 172.25.0.0/16
